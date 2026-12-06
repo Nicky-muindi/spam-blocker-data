@@ -1,0 +1,2 @@
+# spam-blocker-data
+spams
