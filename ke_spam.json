@@ -1,0 +1,7 @@
+[
+  { "number": "+254700000000", "name": "Scam Caller", "score": 90 },
+  { "number": "+254710000000", "name": "Loan Harassment", "score": 85 },
+  { "number": "+254720000000", "name": "Phishing Attempt", "score": 95 },
+  { "number": "+254102026637", "name": "Fake Customer Care", "score": 100 },
+  { "number": "+254111048394", "name": "Debt Collector", "score": 85 }
+]
