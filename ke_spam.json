@@ -1,7 +1,47 @@
+
+
 [
   { "number": "+254700000000", "name": "Scam Caller", "score": 90 },
   { "number": "+254710000000", "name": "Loan Harassment", "score": 85 },
   { "number": "+254720000000", "name": "Phishing Attempt", "score": 95 },
   { "number": "+254102026637", "name": "Fake Customer Care", "score": 100 },
-  { "number": "+254111048394", "name": "Debt Collector", "score": 85 }
+  { "number": "+254111048394", "name": "Debt Collector", "score": 85 },
+
+  { "number": "+254703179085", "name": "Loan Harassment", "score": 94 },
+  { "number": "+254718267306", "name": "Loan Harassment", "score": 91 },
+  { "number": "+254791383865", "name": "Spam Caller", "score": 88 },
+  { "number": "+254758788756", "name": "Loan Harassment", "score": 96 },
+  { "number": "+254743699847", "name": "Aggressive Debt Collector", "score": 97 },
+  { "number": "+254707683765", "name": "Debt Collection Spam", "score": 82 },
+  { "number": "+254768071067", "name": "Loan Harassment", "score": 95 },
+  { "number": "+254768637576", "name": "Spam Caller", "score": 89 },
+  { "number": "+254769019402", "name": "Loan Harassment", "score": 90 },
+  { "number": "+254112758161", "name": "Debt Collection Spam", "score": 86 },
+  { "number": "+254746039955", "name": "Loan Harassment", "score": 93 },
+  { "number": "+254790887629", "name": "Spam Caller", "score": 87 },
+
+  { "number": "+254794249234", "name": "Loan Harassment", "score": 98 },
+  { "number": "+254745718897", "name": "Debt Collection Spam", "score": 92 },
+  { "number": "+254112933780", "name": "Spam Caller", "score": 88 },
+  { "number": "+254704045541", "name": "Loan Harassment", "score": 95 },
+  { "number": "+254759690104", "name": "Debt Collection Spam", "score": 86 },
+  { "number": "+254745792699", "name": "Loan Harassment", "score": 94 },
+  { "number": "+254740975894", "name": "Aggressive Debt Collector", "score": 97 },
+  { "number": "+254799324338", "name": "Loan Harassment", "score": 91 },
+  { "number": "+254757873869", "name": "Spam Caller", "score": 89 },
+  { "number": "+254797274841", "name": "Loan Harassment", "score": 96 },
+  { "number": "+254757939746", "name": "Debt Collection Spam", "score": 90 },
+  { "number": "+254757663496", "name": "Spam Caller", "score": 85 },
+
+  { "number": "+254704005794", "name": "Loan Harassment", "score": 92 },
+  { "number": "+254721963775", "name": "Debt Collection Spam", "score": 88 },
+  { "number": "+254708722468", "name": "Aggressive Debt Collector", "score": 97 },
+  { "number": "+254745772311", "name": "Loan Harassment", "score": 96 },
+  { "number": "+254757940405", "name": "Debt Collection Spam", "score": 84 },
+  { "number": "+254757939781", "name": "Spam Caller", "score": 87 },
+  { "number": "+254710105873", "name": "Loan Harassment", "score": 90 },
+  { "number": "+254757942455", "name": "Debt Collection Spam", "score": 93 },
+  { "number": "+254704582561", "name": "Loan Harassment", "score": 95 },
+  { "number": "+254728891804", "name": "Spam Caller", "score": 89 }
+
 ]
